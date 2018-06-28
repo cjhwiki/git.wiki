@@ -1,3 +1,3 @@
-功能|网址
---|--
-git安装程序|https://git-scm.com/downloads
+功能|网址|备注
+--|--|--
+git安装程序|https://git-scm.com/downloads|官方版本
