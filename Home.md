@@ -1,1 +1,3 @@
-Welcome to the git wiki!
+git
+>主要用来管理代码
+
